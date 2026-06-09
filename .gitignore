@@ -1,0 +1,13 @@
+# Rust build artifacts (regenerable, ~256M)
+/target
+
+# Agent / tooling state — not part of the project
+/.agent-memory
+/.omc
+
+# Editor / OS noise
+*.swp
+.DS_Store
+
+# Note: dist/ is intentionally committed — it holds the pre-built binary
+# that install.sh copies onto PATH without a toolchain.
